@@ -1,0 +1,134 @@
+.cart-page {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 16px 20px 40px;
+}
+
+.cart-page__heading {
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-page__loading,
+.cart-page__error {
+  text-align: center;
+  padding: 60px;
+  font-size: 16px;
+  color: #555;
+}
+
+.cart-page__empty {
+  text-align: center;
+  padding: 60px;
+  font-size: 16px;
+}
+
+.cart-page__shop-btn {
+  background: #FF9900;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 24px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background 0.15s;
+}
+
+.cart-page__shop-btn:hover {
+  background: #e47911;
+}
+
+.cart-page__layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .cart-page__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cart-page__items {
+  background: #fff;
+  border-radius: 4px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.cart-page__subtotal {
+  padding-top: 16px;
+  text-align: right;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Order summary box */
+.order-summary {
+  border: 1px solid #D5D9D9;
+  border-radius: 8px;
+  padding: 18px;
+  background: #fff;
+  position: sticky;
+  top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.order-summary__title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.order-summary__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #333;
+}
+
+.order-summary__free {
+  color: #007600;
+  font-weight: 600;
+}
+
+.order-summary__row--total {
+  font-size: 16px;
+  font-weight: 700;
+  border-top: 1px solid #e3e3e3;
+  padding-top: 10px;
+}
+
+.order-summary__checkout-btn {
+  background: #FF9900;
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.15s;
+  margin-top: 4px;
+}
+
+.order-summary__checkout-btn:hover {
+  background: #e47911;
+}
+
+.order-summary__clear-btn {
+  background: none;
+  border: none;
+  color: #C45500;
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-align: center;
+}

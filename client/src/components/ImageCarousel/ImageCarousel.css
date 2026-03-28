@@ -1,0 +1,47 @@
+.carousel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.carousel__main {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #f8f8f8;
+}
+
+.carousel__main-img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  display: block;
+  padding: 12px;
+}
+
+.carousel__thumbs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.carousel__thumb-btn {
+  border: 2px solid transparent;
+  border-radius: 4px;
+  padding: 2px;
+  cursor: pointer;
+  background: #f3f3f3;
+  transition: border-color 0.15s;
+}
+
+.carousel__thumb-btn:hover,
+.carousel__thumb-btn--active {
+  border-color: #FF9900;
+}
+
+.carousel__thumb-img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  display: block;
+}
