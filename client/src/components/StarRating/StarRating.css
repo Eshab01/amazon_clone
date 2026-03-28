@@ -1,0 +1,24 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  font-size: 14px;
+}
+
+.star--full {
+  color: #FF9900;
+}
+
+.star--half {
+  color: #FF9900;
+}
+
+.star--empty {
+  color: #ccc;
+}
+
+.star-rating__count {
+  color: #007185;
+  font-size: 12px;
+  margin-left: 4px;
+}

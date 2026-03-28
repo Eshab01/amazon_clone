@@ -1,0 +1,28 @@
+.searchbar {
+  display: flex;
+  width: 100%;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.searchbar__input {
+  flex: 1;
+  padding: 8px 14px;
+  font-size: 14px;
+  border: none;
+  outline: none;
+  background: #fff;
+}
+
+.searchbar__btn {
+  background: #FF9900;
+  border: none;
+  padding: 0 16px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.searchbar__btn:hover {
+  background: #e47911;
+}
